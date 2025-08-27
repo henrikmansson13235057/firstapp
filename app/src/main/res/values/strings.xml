@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">firstapp</string>
+
+    <string name="earth">Earth</string>
+    <string name="moon">Moon</string>
+    <string name="sun">Moon</string>
+    <string name="hello_world" />
+
+    <string-array name="system">
+        <item>@string/earth</item>
+        <item>@string/moon</item>
+        <item>@string/sun</item>
+    </string-array>
+
 </resources>
