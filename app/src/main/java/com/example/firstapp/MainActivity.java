@@ -31,7 +31,7 @@ public class MainActivity extends AppCompatActivity {
 
             CharSequence current = tv.getText();
             // Använd sträng från resources om din TextView har android:text="@string/hello_world"
-            CharSequence hello = String ("Hello World"); // eller "Hello World"
+            CharSequence hello = getString(R.string.hello_world); // eller "Hello World"
 
             if (hello.equals(current)) {
                 tv.setText("Du klickade!");
